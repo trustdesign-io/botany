@@ -4798,8 +4798,8 @@
       "name": "Corylus avellana L.",
       "name_html": "<i>Corylus avellana</i> L.",
       "family": "Betulaceae",
-      "det": "D.C. Chambers, 7 Dec 2026 — not keyed",
-      "label_read": null,
+      "det": "Label (CORYLUS AVELLANA x5 (HAZEL)), read by D.C. Chambers — not keyed",
+      "label_read": "CORYLUS AVELLANA x5 (HAZEL) Keep plants in frost free environment with roots covered until ready to plant. Use bonemeal or rootgrow when planting. Keep well watered. £6.99",
       "note": null,
       "common_names": "Hazel",
       "native_range": null,
@@ -4807,14 +4807,29 @@
       "provenance": null,
       "diagnostic": null,
       "near_misses": null,
-      "work_done": "Planted hazel whips.",
+      "work_done": "Planted five hazel whips (sold as a pack of five).",
       "how_studied": null,
       "observed": null,
       "sources": "POWO, accessed 8 Dec 2026: <i>Corylus avellana</i> L. accepted.",
       "open_questions": null,
       "powo_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295446-1",
       "log": [],
-      "images": []
+      "images": [
+        {
+          "kind": "own",
+          "src": "/images/064.jpg",
+          "thumb": "/images/064-thumb.jpg",
+          "width": 768,
+          "height": 1024,
+          "alt": "The plant label: CORYLUS AVELLANA x5 (HAZEL), with planting instructions and a £6.99 price",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-07"
+        }
+      ]
     },
     {
       "record_no": "D055",
