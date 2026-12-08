@@ -4815,6 +4815,41 @@
       "powo_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295446-1",
       "log": [],
       "images": []
+    },
+    {
+      "record_no": "D055",
+      "type": "day",
+      "date": "2026-12-02",
+      "site": "Riverview Academy",
+      "organisation": "Riverview Academy",
+      "capacity": "volunteer",
+      "hours": null,
+      "with_whom": null,
+      "tasks": [
+        "Put in posts and a rope fence around the minibeast area"
+      ],
+      "projects": [
+        "Greenfinch"
+      ],
+      "note": "Recorded later from Danny's recollection; he thinks this was the work on 2 Dec.",
+      "sources": null,
+      "open_questions": null,
+      "images": [
+        {
+          "kind": "own",
+          "src": "/images/D055.jpg",
+          "thumb": "/images/D055-thumb.jpg",
+          "width": 1024,
+          "height": 768,
+          "alt": "The minibeast area with new wooden posts and a rope fence in front of the Bug City insect hotel and the stacked logs",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": null
+        }
+      ]
     }
   ]
 }
