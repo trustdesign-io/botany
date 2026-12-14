@@ -5017,7 +5017,78 @@
       "note": null,
       "sources": null,
       "open_questions": null,
-      "images": []
+      "images": [
+        {
+          "kind": "own",
+          "src": "/images/D057.jpg",
+          "thumb": "/images/D057-thumb.jpg",
+          "width": 1024,
+          "height": 768,
+          "alt": "The new noticeboard on a post at the path into the Forest Area, with the welcome and rules signs",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-14"
+        },
+        {
+          "kind": "own",
+          "src": "/images/D057-2.jpg",
+          "thumb": null,
+          "width": 1024,
+          "height": 768,
+          "alt": "The rebuilt dead hedge in front of the school fence, roped off",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-14"
+        },
+        {
+          "kind": "own",
+          "src": "/images/D057-3.jpg",
+          "thumb": null,
+          "width": 768,
+          "height": 1024,
+          "alt": "The tit box on a tree trunk, with the new Blue Tits sign below it",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-14"
+        },
+        {
+          "kind": "own",
+          "src": "/images/D057-4.jpg",
+          "thumb": null,
+          "width": 1024,
+          "height": 768,
+          "alt": "The tidied Forest Area, with the log circle among the trees and a pile of old timber at the side",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-14"
+        },
+        {
+          "kind": "own",
+          "src": "/images/D057-5.jpg",
+          "thumb": null,
+          "width": 1024,
+          "height": 768,
+          "alt": "A line of logs along the hedge beside the school building",
+          "credit": "D.C. Chambers",
+          "licence": null,
+          "licence_url": null,
+          "source": null,
+          "source_url": null,
+          "taken": "2026-12-14"
+        }
+      ]
     }
   ]
 }
