@@ -636,6 +636,28 @@
       ]
     },
     {
+      "record_no": "S004",
+      "type": "studied",
+      "date": "2026-12-17",
+      "site": "Lullingstone Castle, Eynsford, Kent",
+      "projects": [],
+      "name": "Yucca 'French Flag'",
+      "name_html": "<i>Yucca</i> 'French Flag'",
+      "family": "Asparagaceae",
+      "how_studied": "Shown and described by T. Hart Dyke. Not worked with: only studied.",
+      "note": "Hybrid, <i>Y. filamentosa</i> × <i>Y. rostrata</i>. Very hardy; T. Hart Dyke sees it as a plant for the changing climate. Being overwintered in a polytunnel, to be planted in The World Garden, Mexico bed in spring. Man-made, so not naturally occurring, which goes against the theme of the garden, but kept for its story of resilience.",
+      "common_names": null,
+      "native_range": null,
+      "habit": null,
+      "diagnostic": null,
+      "near_misses": null,
+      "observed": null,
+      "sources": "Parentage, breeder (Frédéric Julien) and year (2016): Promesse de Fleurs nursery listing, accessed 17 Dec 2026. Parent names: WCVP (via ChecklistBank), accessed 17 Dec 2026: accepted.",
+      "open_questions": null,
+      "powo_url": null,
+      "images": []
+    },
+    {
       "record_no": "010",
       "type": "worked",
       "date": "2026-08-14",
@@ -5098,14 +5120,14 @@
       "organisation": "Lullingstone Castle",
       "capacity": "volunteer",
       "hours": null,
-      "with_whom": null,
+      "with_whom": "T. Hart Dyke, F. Jones, S. Carter, J. Moorekite and Jackie",
       "tasks": [
         "Cut back all the dead grass and plants in the meadow bed"
       ],
       "projects": [],
       "note": null,
       "sources": null,
-      "open_questions": "Who D.C. Chambers worked with is not recorded.",
+      "open_questions": null,
       "images": []
     }
   ]
